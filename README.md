@@ -1,8 +1,5 @@
 <img width="1920" height="1080" alt="225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9" src="https://github.com/user-attachments/assets/70890f46-d978-48f8-b27a-903fdf101c7e" />
 
-<img width="320" height="320" alt="ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/1a790c02-6ba2-4acc-98ea-cc016851b2f8" /> 
-
-
 # Hey, I'm Arjun 👋
 
 ### M.Sc. Data Science @ FAU Erlangen-Nürnberg
