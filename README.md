@@ -142,3 +142,23 @@
 <p align="center">
   <b>Still learning. Still building. Probably debugging something.</b>
 </p>
+
+---
+
+# 📊 GitHub Activity & Contributions
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=arjunselvakumar93&theme=radical&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arjunselvakumar93&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunselvakumar93&theme=react-dark&hide_border=true&color=ff398b&line=ff398b&point=ffffff" alt="Contribution Graph"/>
+</p>
+
+---
