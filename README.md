@@ -145,24 +145,15 @@
 
 ---
 
-# 📊 GitHub Activity & Contributions
+---
+
+## 🔥 GitHub Contributions
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=arjunselvakumar93&theme=radical&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=arjunselvakumar93&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/ff398b/arjunselvakumar93" alt="GitHub Contribution Graph" width="100%"/>
-</p>
-
 ---
-
 ## 📈 Contribution Activity
 
 <p align="center">
