@@ -144,20 +144,12 @@
 </p>
 
 ---
-
 ---
 
 ## 🔥 GitHub Contributions
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=arjunselvakumar93&theme=radical&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunselvakumar93&theme=react-dark&hide_border=true&color=ff398b&line=ff398b&point=ffffff" alt="Contribution Graph"/>
+  <img src="https://streak-stats.demolab.com?user=arjunselvakumar93&theme=github-dark&hide_border=true&ring=39D353&fire=39D353&currStreakNum=39D353&currStreakLabel=39D353&sideNums=39D353&sideLabels=39D353&dates=8B949E&background=0D1117" alt="GitHub Streak"/>
 </p>
 
 ---
